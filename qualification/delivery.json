@@ -1,0 +1,21 @@
+{
+  "battery": "8f76e78410314f5983abf8bb87fc4bdc",
+  "files": {
+    "Graph/graph.py": "a82c5adaca803e17bc762c91fa57f8f5001dfea30a48044b1978e122796b2270",
+    "Graph/plan.md": "5b04380e1eaac52110c557799f51b2e7222c06b363a80e65497ae10c5ccb8ea8",
+    "Host/USAGE.md": "6c2bbc4a5e9cd7fee20ba774a38583d7677b6bfe57f01a0392fe9e0a65c84e75",
+    "Host/host.py": "c38797d62608cd79b34395b4c907c355cc4e8b32d1641df5f59b56b6cb6c1490",
+    "Host/plan.md": "dfbecac63f6f4beb3474c501f71b1cf3fd0209c75e6a4af5763172f3d86b8dcf",
+    "Ledger/ledger.py": "ad9f05c9bf9e4a48b9d0108ea9ca9a5e6ef76b14f8232884517742bf6db8d9d2",
+    "Ledger/plan.md": "89f28a6c43c9174c69f05ca6423add674cf1ddf39048327e9cc492cda066468b"
+  },
+  "wire": {
+    "edge": "",
+    "modules": {
+      "Graph": "graph.py",
+      "Host": "host.py",
+      "Ledger": "ledger.py"
+    },
+    "root_tests": 4
+  }
+}
