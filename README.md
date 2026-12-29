@@ -49,3 +49,24 @@ Keep the database private. It contains scoped references and their local key. Tr
 Set `CONSTELLATION_ROOT` to the trusted checkout. In this repository run `python -m unittest discover -s tests`. For an independent reader check run `node tests/atlas-check.cjs /path/to/atlas/src/js /path/to/board-export` with Node 22. The reader test needs the actual Atlas source.
 
 [Construction requirements and adverse cases](SPECIFICATION.md) describe the full horizon. A passing test or a successful export alone cannot establish unrestricted client enforcement, automated semantic equivalence or general optimization.
+
+## Host observations and recovery
+
+Use `lightboard.monitor.Monitor(ledger, revision)` for trusted local sensors.
+The Constellation adapter handles Codex hook input. Supply individual App
+Server notifications or OTLP JSON log exports to `ingest`. Pass independently
+observed effects to `observe("effect", session, call, stage, data)`. A matching
+session and call ID groups reports. Different identifiers remain unmatched.
+An observation cannot prove authority, successful execution or recipient use.
+
+`audit()` reports pre/post pairs, pending calls, holds, anomalies and observations
+without a matching pre-call. External coverage remains unknown. Protect the
+database and sensor input channel. Values are locally keyed, and the database
+also contains the key. Never expose the recovery interface as an untrusted RPC.
+
+A trusted reader may use `rescue` to deliver the independently recovered result
+of an interrupted attempt once. Supply the original ticketed payload, an
+observed result carrying the same commitments, independent evidence and the
+reader. The host must verify the evidence and recipient before calling.
+No operation is re-executed. Interrupted readers require separate effect
+reconciliation. The original frozen qualification covers only its original files.
